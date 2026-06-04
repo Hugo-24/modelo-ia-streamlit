@@ -1,0 +1,20 @@
+{
+  "regresion": {
+    "archivo_xlsx": "/mnt/data/dataset_prueba_regresion_clientes.xlsx",
+    "archivo_csv": "/mnt/data/dataset_prueba_regresion_clientes.csv",
+    "registros": 3000,
+    "target": "gasto_mensual_estimado_cop",
+    "faltantes": 75,
+    "media_target": 3432994,
+    "min_target": 439000,
+    "max_target": 7263000
+  },
+  "clasificacion": {
+    "archivo_xlsx": "/mnt/data/dataset_prueba_clasificacion_credito.xlsx",
+    "archivo_csv": "/mnt/data/dataset_prueba_clasificacion_credito.csv",
+    "registros": 3000,
+    "target": "solicitud_aprobada",
+    "faltantes": 60,
+    "tasa_aprobacion": 0.5413
+  }
+}
